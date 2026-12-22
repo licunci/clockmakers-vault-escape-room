@@ -1,5 +1,9 @@
 # The Clockmaker's Vault
 
+[![make.fun competition](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)](https://make.fun/c/best-escape-room-game-20261221-1600)
+[![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/licunci/clockmakers-vault-escape-room/rank.svg)](https://make.fun/c/best-escape-room-game-20261221-1600)
+[![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/licunci/clockmakers-vault-escape-room/reward.svg)](https://make.fun/c/best-escape-room-game-20261221-1600)
+
 An original escape-room game for the make.fun bounty
 “Make the best escape room game”.
 
