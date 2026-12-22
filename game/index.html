@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Clockmaker's Vault — an escape room</title>
+<link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+<main id="stage">
+  <header id="hud">
+    <div class="brand"><span class="brand-mark">◷</span> The Clockmaker's Vault</div>
+    <div id="locks-hud" aria-label="Door locks">
+      <span id="hud-keypad" class="lock-chip">⌨ Keypad</span>
+      <span id="hud-dial" class="lock-chip">◎ Dial rings</span>
+      <span id="hud-key" class="lock-chip">◆ Brass key</span>
+    </div>
+    <div class="hud-right">
+      <span id="timer" title="Time in the room">00:00</span>
+      <button id="hint-btn" type="button">Hint</button>
+      <button id="sound-btn" type="button" aria-pressed="true">Sound on</button>
+      <button id="restart-btn" type="button">Restart</button>
+    </div>
+  </header>
+
+  <section id="room-wrap">
+    <div id="room"></div>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <div id="panel" hidden></div>
+    <div id="ending" hidden></div>
+    <div id="intro">
+      <div class="intro-card">
+        <p class="eyebrow">One room · three locks · no way back</p>
+        <h1>The Clockmaker's Vault</h1>
+        <p>The keeper locked you in at midnight and left his clues in plain sight.
+           Read the room, chain what you find, and open all three locks on the door.</p>
+        <ul class="intro-rules">
+          <li>Click anything that catches your eye to examine it.</li>
+          <li>Pick an item from your inventory, then click where to use it.</li>
+          <li>Keys: <b>H</b> hint · <b>Esc</b> close · <b>0–9</b> on the keypad</li>
+        </ul>
+        <button id="start-btn" type="button">Step into the room</button>
+      </div>
+    </div>
+  </section>
+
+  <footer id="inventory-bar">
+    <span class="inv-label">Inventory</span>
+    <div id="inventory"></div>
+    <p id="message">The door has three locks. The room is keeping the answers.</p>
+  </footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
